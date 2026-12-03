@@ -1,0 +1,6 @@
+name: r7act
+runs:
+  using: composite
+  steps:
+    - run: echo "R7ACTION GOOD-7f0d4a"
+      shell: bash
